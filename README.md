@@ -27,3 +27,12 @@
 ## Thanks to
 
 - [Starry](https://github.com/MotherStarry)
+
+<!-- BLOOM_BUILD_START -->
+This theme was built using [bloom](https://github.com/rose-pine/rose-pine-bloom):
+
+```sh
+bloom build template.conf -o themes --plain
+```
+
+<!-- BLOOM_BUILD_END -->
